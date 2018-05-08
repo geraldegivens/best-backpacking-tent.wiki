@@ -1,14 +1,13 @@
-_It is quite a daunting task to find the best backpacking tent 3-person due to numbers of available products out today. To make the work a bit easier and faster, I will provide you essential details regarding the product. You need to read throughout this post and learn the things you will need to buy the right product!_
+_It is quite a daunting task to find the best backpacking tent 3-person due to numbers of available products out today. To make the work a bit easier and faster, I will provide you essential details regarding the product. You need to read throughout this post and learn the things you will need to buy the right product!
 
 ![](https://imgur.com/swjO1Ks)
-
 **Introduction**
 
 Have you planned on going to an outdoor adventure? If yes, do you have your backpacking tent now? How about the best backpacking tent 3-person if you are only three in a group? If you don’t have one yet, don’t waste most of your time shopping for the one you think is best. Instead, read this post, and you can choose the right product right away. 
 Since you need a tent ideal for three persons, taking note of some considerations is essential. Learn more about the top products and their reviews along with a buying guide below!
 
 **Product Comparison Table**
-__
+
 Below are our top picks that you might choose from:
 
 | **Name** |	**Price** |	**Rating** |
