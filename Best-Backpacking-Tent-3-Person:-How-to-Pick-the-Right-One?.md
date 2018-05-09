@@ -1,4 +1,4 @@
-_It is quite a daunting task to find the best backpacking tent 3-person due to numbers of available products out today. To make the work a bit easier and faster, I will provide you essential details regarding the product. You need to read throughout this post and learn the things you will need to buy the right product!
+It is quite a daunting task to find the best backpacking tent 3-person due to numbers of available products out today. To make the work a bit easier and faster, I will provide you essential details regarding the product. You need to read throughout this post and learn the things you will need to buy the right product!
 
 ![](https://www.nps.gov/noat/planyourvisit/images/yellow-tent-on-green-grass-in-front-of-mountain.jpg?maxwidth=1200&autorotate=false)
 **Introduction**
