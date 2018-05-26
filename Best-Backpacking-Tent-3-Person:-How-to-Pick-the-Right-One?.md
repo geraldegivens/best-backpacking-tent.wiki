@@ -12,11 +12,11 @@ Below are our top picks that you might choose from:
 
 | **Name** |	**Price** |	**Rating** |
 |-----|-------|--------|
-| **Yuebo Instant Family Tent 2-3 Person Automatic Pop Up Tents**   | $ | 4.6 |
-| **Winterial 3 Person Tent**  | $$ | 4.5 |
-| **ALPS Mountaineering Zephyr 3-Person Tent** | $$$ | 4.4 |
-| **Semoo Water Resistant D-Style Door Dome Tent**  | $$ | 4.2 |
-| **Core 3 Person Instant Dome Tent**  | $ | 4.2 |
+| **[Yuebo Instant Family Tent 2-3 Person Automatic Pop Up Tents](https://www.amazon.com/YUEBO-Instant-Automatic-Waterproof-Backpacking/dp/B075F5L7BD/)**   | $ | 4.6 |
+| **[Winterial 3 Person Tent](https://www.amazon.com/Winterial-Lightweight-Camping-Backpacking-Compact/dp/B01I0BJQEG/)**  | $$ | 4.5 |
+| **[ALPS Mountaineering Zephyr 3-Person Tent](https://www.amazon.com/ALPS-Mountaineering-Zephyr-3-Person-Tent/dp/B00AU6CYSA/)** | $$$ | 4.4 |
+| **[Semoo Water Resistant D-Style Door Dome Tent](https://www.amazon.com/dp/B01MXXZ46B/)**  | $$ | 4.2 |
+| **[Core 3 Person Instant Dome Tent](https://www.amazon.com/CORE-Person-Instant-Dome-Tent/dp/B00VDPTDLI/)**  | $ | 4.2 |
 
 **How to Pick the Best Tent for Backpacking?**
 
